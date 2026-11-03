@@ -42,7 +42,7 @@ header { display: flex; align-items: center; justify-content: space-between; pad
 .hero .icon { width: 112px; height: 112px; border-radius: 26px; box-shadow: 0 10px 30px rgba(232, 112, 125, .25); }
 .hero h1 { font-size: 40px; margin: 20px 0 4px; letter-spacing: -0.02em; }
 .hero p { color: var(--muted); font-size: 18px; margin: 0 auto; max-width: 30em; }
-.badge { display: inline-block; margin-top: 24px; padding: 10px 20px; border-radius: 999px; background: var(--pink-soft); color: var(--pink); font-weight: 600; font-size: 14px; }
+.store { display: inline-block; margin-top: 24px; padding: 14px 28px; border-radius: 999px; background: var(--pink); color: #fff; font-weight: 700; font-size: 16px; text-decoration: none; box-shadow: 0 8px 20px rgba(232, 112, 125, .3); }
 
 .stages { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 40px 0 8px; }
 .stage { background: #fff; border-radius: 20px; padding: 10px 6px 12px; text-align: center; border: 1px solid var(--line); }
